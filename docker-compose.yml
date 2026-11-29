@@ -1,0 +1,8 @@
+# Lancer le site : docker compose up --build
+# Puis ouvrir http://localhost:8080
+services:
+  front:
+    build: .
+    ports:
+      - "8080:80"
+    restart: unless-stopped
